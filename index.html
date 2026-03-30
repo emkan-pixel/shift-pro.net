@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shift Pro | حلول برمجة وتسويق رقمي</title>
+    <meta
+      name="description"
+      content="Shift Pro شركة مصرية متخصصة في البرمجة، التسويق الرقمي، إدارة السوشيال ميديا، والاستضافة مع نظام باقات وسلة شراء متكاملة."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar container">
+      <a class="logo" href="#home" aria-label="Shift Pro">
+        <span class="logo-badge">SP</span>
+        <div>
+          <strong>Shift Pro</strong>
+          <small>Software & Media</small>
+        </div>
+      </a>
+      <nav>
+        <a href="#services">الخدمات</a>
+        <a href="#packages">الباقات</a>
+        <a href="#shop">المتجر</a>
+        <a href="#about">عن الشركة</a>
+        <a href="#contact">تواصل</a>
+      </nav>
+      <button id="cartButton" class="cart-button" type="button">
+        🛒 السلة <span id="cartCount">0</span>
+      </button>
+    </header>
+
+    <main id="home">
+      <section class="hero container">
+        <div>
+          <p class="eyebrow">شركة مصرية للبرمجة والسوشيال ميديا</p>
+          <h1>نبني حضورك الرقمي من الفكرة إلى البيع الفعلي</h1>
+          <p>
+            نقدم حلول تصميم وبرمجة وتسويق متكاملة مع باقات جاهزة للشراء، وسلة
+            دفع احترافية تساعدك على إطلاق مشروعك بسرعة وثقة.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#packages">ابدأ باقة الآن</a>
+            <a class="btn btn-light" href="#contact">اطلب استشارة مجانية</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <h3>جاهزون للتقديم على بوابة الدفع</h3>
+          <ul>
+            <li>✅ خدمات وأسعار واضحة</li>
+            <li>✅ سلة شراء وCheckout</li>
+            <li>✅ طلبات فعلية وحالة الدفع</li>
+            <li>✅ صفحات قانونية أساسية</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="services" class="section container">
+        <div class="section-head">
+          <h2>خدماتنا الأساسية</h2>
+          <p>نفس نشاط الشركة بشكل أحدث وقابل للبيع أونلاين.</p>
+        </div>
+        <div id="serviceGrid" class="grid"></div>
+      </section>
+
+      <section id="packages" class="section alt">
+        <div class="container">
+          <div class="section-head">
+            <h2>باقات جاهزة</h2>
+            <p>باقات شهرية وسنوية مناسبة للشركات الناشئة والمتوسطة.</p>
+          </div>
+          <div id="packageGrid" class="grid"></div>
+        </div>
+      </section>
+
+      <section id="shop" class="section container">
+        <div class="section-head">
+          <h2>منتجات رقمية</h2>
+          <p>منتجات جاهزة للتحميل أو الاستخدام الفوري لدعم أعمالك.</p>
+        </div>
+        <div id="productGrid" class="grid"></div>
+      </section>
+
+      <section id="about" class="section alt">
+        <div class="container about">
+          <div>
+            <h2>عن Shift Pro</h2>
+            <p>
+              Shift Pro فريق مصري متخصص في بناء المواقع، المتاجر الإلكترونية،
+              خطط التسويق، وإدارة الحملات الإعلانية لزيادة المبيعات.
+            </p>
+            <p>
+              نهتم بالنتائج الفعلية: ظهور أقوى، طلبات أكثر، وتجربة عميل ممتازة من
+              أول زيارة حتى الدفع.
+            </p>
+          </div>
+          <div class="kpis">
+            <article>
+              <strong>+120</strong>
+              <span>عميل تم خدمته</span>
+            </article>
+            <article>
+              <strong>+300</strong>
+              <span>حملة إعلانية</span>
+            </article>
+            <article>
+              <strong>98%</strong>
+              <span>رضا العملاء</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container legal">
+        <h2>صفحات مهمة لبوابة الدفع</h2>
+        <div class="legal-grid">
+          <article>
+            <h4>سياسة الخصوصية</h4>
+            <p>نوضح طريقة جمع واستخدام بيانات العملاء بشكل شفاف.</p>
+          </article>
+          <article>
+            <h4>الشروط والأحكام</h4>
+            <p>بنود التعاقد، مواعيد التنفيذ، والالتزامات المالية.</p>
+          </article>
+          <article>
+            <h4>سياسة الإلغاء والاسترجاع</h4>
+            <p>آلية الاسترجاع، المدد الزمنية، وحالات الاستثناء.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section alt">
+        <div class="container contact-box">
+          <h2>تواصل معنا</h2>
+          <p>جاهزين نبني لك خطة مناسبة لهدفك وميزانيتك.</p>
+          <ul>
+            <li>📞 0100 000 0000</li>
+            <li>✉️ hello@shift-pro.net</li>
+            <li>📍 القاهرة، مصر</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <aside id="cartDrawer" class="cart-drawer" aria-hidden="true">
+      <div class="cart-header">
+        <h3>سلة المشتريات</h3>
+        <button id="closeCart" type="button" class="icon-btn">✕</button>
+      </div>
+      <div id="cartItems" class="cart-items"></div>
+      <div class="cart-footer">
+        <p>
+          الإجمالي: <strong id="cartTotal">0</strong>
+          <span>ج.م</span>
+        </p>
+        <button id="checkoutBtn" class="btn btn-primary" type="button">
+          متابعة الدفع
+        </button>
+      </div>
+    </aside>
+
+    <dialog id="checkoutDialog">
+      <form id="checkoutForm" method="dialog">
+        <h3>إتمام الطلب</h3>
+        <label>الاسم الكامل <input required name="name" /></label>
+        <label>رقم الهاتف <input required name="phone" /></label>
+        <label>البريد الإلكتروني <input required type="email" name="email" /></label>
+        <label>ملاحظات <textarea name="notes" rows="3"></textarea></label>
+        <button class="btn btn-primary" type="submit">تأكيد الطلب</button>
+      </form>
+    </dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>
